@@ -1,4 +1,4 @@
-# 📂Lumina Knowlegde Fetch
+# 📂Lumina Knowlegde Agent
 
 ### *Dynamic Multi-Source Agentic RAG*
 
@@ -38,8 +38,8 @@ A professional, agentic Retrieval-Augmented Generation (RAG) application built w
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/tanya-soni-git/knowlegde_fetch-rag_dynamic.git
-   cd knowlegde_fetch-rag_dynamic
+   git clone https://github.com/mcaprojectgroup06-dotcom/Lumina-Knowledge-Agent
+   cd Lumina-Knowledge-Agent
 
 2. **Install dependencies:**
    ```bash
